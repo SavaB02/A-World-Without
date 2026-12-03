@@ -10,16 +10,17 @@ config_version=5
 
 [application]
 
-config/name="Resources"
+config/name="A World Without"
+config/description="Technical Demonstration"
 run/main_scene="uid://886u32n6x1rs"
 config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="uid://c4jeym7lfk3ug"
 
 [display]
 
 window/size/viewport_width=1920
 window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
 
 [file_customization]
 
