@@ -161,6 +161,166 @@
 			"slot_role": "Aftermath",
 			"emoji_id": 6,
 			"text": "Seasons passed and the world continued to change. Yet beneath the appearance of new growth remained the deep roots of a sorrow that time could not erase."
+		}		,
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 7,
+			"text": "In a world where nothing lasted forever, reminders of mortality could be found everywhere. Yet there was still a desire to believe that some things might withstand the passage of time."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 7,
+			"text": "Despite the shadows of the past, there was a chance to leave something meaningful behind. Perhaps life could offer more than the certainty of its eventual end."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 7,
+			"text": "The signs of approaching ruin were ignored until they could no longer be denied. What had once seemed a distant possibility became an unavoidable reality."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 7,
+			"text": "What had once brought meaning to life was gone, leaving behind nothing but memories. Its absence served as a cruel reminder that nothing was truly permanent."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 7,
+			"text": "Like names carved into weathered gravestones, the memories slowly faded with time. Yet the pain of what had been lost remained."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 8,
+			"text": "There was once a heart filled with sincere affection and a desire to find happiness. In a world often lacking compassion, such feelings were both precious and fragile."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 8,
+			"text": "A genuine feeling of warmth offered comfort against the uncertainties of life. Perhaps there was still something worth believing in after all."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 8,
+			"text": "The heart refused to accept what reason had already begun to understand. Feelings that once offered comfort gradually became a source of suffering."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 8,
+			"text": "Something deeply cherished slipped away, leaving a wound that no remedy could heal. The heart could only endure what it could not change."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 8,
+			"text": "Though life continued, a part of the heart remained trapped in the past. Some feelings endured long after the happiness that had given rise to them was gone."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 9,
+			"text": "Like a bird watching the world from behind the bars of a cage, a restless soul dreamed of a life beyond familiar limitations. Freedom seemed so close, yet remained beyond reach."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 9,
+			"text": "The possibility of a different life appeared like an open window to a restless bird. For a moment, even the distant horizon seemed within reach."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 9,
+			"text": "The desire to escape grew stronger than the willingness to recognise danger. In reaching too desperately for freedom, the situation became increasingly difficult to escape."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 9,
+			"text": "Like a bird disappearing beyond the horizon, the possibility of happiness slipped further and further away. No effort could bring it back."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 9,
+			"text": "The songs of birds continued to fill the morning air, indifferent to the sorrow below. The freedom they possessed was a painful reminder of what might have been."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 10,
+			"text": "Life flowed quietly like a river through familiar lands. Few considered how easily its peaceful course could be changed by forces beyond their control."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 10,
+			"text": "The promise of change offered relief from the burdens of the past. Like fresh rain upon dry earth, it brought a renewed sense of possibility."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 10,
+			"text": "Troubles accumulated like rising waters, gradually becoming impossible to contain. By the time their true extent became apparent, there was little that could be done."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 10,
+			"text": "Like something carried away by a powerful current, what mattered most slipped beyond reach. All that remained was the helplessness of being unable to change its course."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 10,
+			"text": "Time continued to flow like a river that could never return to its source. The past grew more distant, but the sorrow it carried never truly disappeared."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 11,
+			"text": "Among the ordinary things in life, there was something considered more precious than the finest jewel. Its true value was understood by few."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 11,
+			"text": "A rare opportunity appeared, offering the promise of something truly valuable. It seemed that the hardships endured might finally have been worthwhile."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 11,
+			"text": "The pursuit of something seemingly precious began to overshadow the things that truly mattered. Its brilliance concealed the growing cost of obtaining it."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 11,
+			"text": "Only after the loss did the true value of what had once been possessed become apparent. No treasure in the world could offer a worthy replacement."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 11,
+			"text": "What remained were memories treasured more dearly than any jewel. Their value grew with time, as did the sorrow of knowing they belonged to a world that could never return."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 12,
+			"text": "Stories of legendary creatures inspired dreams of strength and greatness. Yet few spoke of the suffering that often accompanied the pursuit of such ideals."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 12,
+			"text": "The promise of overcoming even the greatest hardships awakened a powerful sense of hope. For a moment, nothing seemed beyond the limits of possibility."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 12,
+			"text": "Like a dragon consumed by its own greed, the desire for more grew beyond all restraint. What once seemed a source of strength became impossible to control."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 12,
+			"text": "Even the greatest strength proved powerless against what was unfolding. Everything that had seemed worth fighting for was lost despite the struggle to preserve it."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 12,
+			"text": "What might once have become a glorious legend survived only as a tale of sorrow. Its memory served as a warning that even the mighty could be brought to ruin."
 		}
 	]
 }

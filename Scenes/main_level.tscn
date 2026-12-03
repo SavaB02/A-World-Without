@@ -9,18 +9,21 @@
 [ext_resource type="Script" uid="uid://dd3qhmmu5xd02" path="res://Scripts/StoryTellerRelated/storyteller_inventory.gd" id="5_2jcip"]
 [ext_resource type="PackedScene" uid="uid://bhx8wj22xa8b5" path="res://Scenes/story_ui.tscn" id="5_a2ia3"]
 [ext_resource type="Resource" uid="uid://da8h7lmdndtnu" path="res://Resources/BookData/mystery_book_data.tres" id="5_and0o"]
-[ext_resource type="Script" uid="uid://dqe2h07cxh2d4" path="res://Scripts/StoryTellerRelated/storyteller_data.gd" id="6_6l6h0"]
 [ext_resource type="PackedScene" uid="uid://xpyryrbcwhu8" path="res://Scenes/dialogue_ui.tscn" id="6_236hc"]
-[ext_resource type="Resource" uid="uid://c4mt8gbqrh5vg" path="res://Resources/StoryTellers/test1_storyteller_data.tres" id="7_o18aq"]
-[ext_resource type="Resource" uid="uid://bqp51ysi84toc" path="res://Resources/StoryTellers/test2_storyteller_data.tres" id="8_hd7sb"]
-[ext_resource type="Resource" uid="uid://epq40xy0qub0" path="res://Resources/StoryTellers/test3_storyteller_data.tres" id="9_5vthg"]
 [ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="14_unus1"]
 [ext_resource type="Resource" uid="uid://ckflk8c560b2u" path="res://Resources/EmojiData/wolf_emoji_data.tres" id="15_vgie2"]
 [ext_resource type="Resource" uid="uid://djjqy07ogvp75" path="res://Resources/EmojiData/man_emoji_data.tres" id="16_and0o"]
+[ext_resource type="Resource" uid="uid://nc87e63h5fkj" path="res://Resources/EmojiData/skull_emoji_data.tres" id="17_8ce4n"]
 [ext_resource type="Resource" uid="uid://d0gkw8e6hbn6q" path="res://Resources/EmojiData/fire_emoji_data.tres" id="17_vgie2"]
 [ext_resource type="Resource" uid="uid://1xa3hqlp201d" path="res://Resources/EmojiData/crown_emoji_data.tres" id="18_d4dc6"]
+[ext_resource type="Resource" uid="uid://etpymjg115sp" path="res://Resources/EmojiData/heart_emoji_data.tres" id="18_o0i6v"]
+[ext_resource type="Resource" uid="uid://cvvoo4ypigfy4" path="res://Resources/EmojiData/bird_emoji_data.tres" id="19_1ubp3"]
 [ext_resource type="Resource" uid="uid://cwqay6j1fhj6i" path="res://Resources/EmojiData/key_emoji_data.tres" id="19_7wxy1"]
 [ext_resource type="Resource" uid="uid://bgidxwgwqhqjq" path="res://Resources/EmojiData/tree_emoji_data.tres" id="20_8ce4n"]
+[ext_resource type="Resource" uid="uid://bqtb1t0gt8llw" path="res://Resources/EmojiData/water_emoji_data.tres" id="20_oi0bv"]
+[ext_resource type="Resource" uid="uid://g21qrqcosovw" path="res://Resources/EmojiData/gem_emoji_data.tres" id="21_yfdo3"]
+[ext_resource type="Resource" uid="uid://rufnnnarexfc" path="res://Resources/EmojiData/dragon_emoji_data.tres" id="22_eckhq"]
+[ext_resource type="PackedScene" uid="uid://2g3rm0t5d258" path="res://Scenes/tutorial_ui.tscn" id="24_o0i6v"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jf8f8"]
 bg_color = Color(0.23137255, 0.22352941, 0.2, 1)
@@ -81,13 +84,12 @@ available_books = Array[ExtResource("2_6l6h0")]([ExtResource("4_qbrl8"), ExtReso
 type_selector = NodePath("../BookTypeButton")
 write_story_button = NodePath("../WriteButton")
 
+[node name="StorytellerManager" type="Node" parent="." unique_id=565067650]
+script = ExtResource("5_2jcip")
+
 [node name="StoryGenerator" type="Node" parent="." unique_id=1067397027]
 script = ExtResource("2_ikcpc")
 story_library = ExtResource("3_5erdv")
-
-[node name="StoryTellersInventory" type="Node" parent="." unique_id=298792964]
-script = ExtResource("5_2jcip")
-storytellers = Array[ExtResource("6_6l6h0")]([ExtResource("7_o18aq"), ExtResource("8_hd7sb"), ExtResource("9_5vthg")])
 
 [node name="WriteButton" type="Button" parent="." unique_id=1398251290]
 anchors_preset = 1
@@ -143,8 +145,8 @@ offset_left = 341.0
 offset_top = 684.0
 offset_right = 1141.0
 offset_bottom = 904.0
-inventory = NodePath("../StoryTellersInventory")
-available_emojis = Array[ExtResource("14_unus1")]([ExtResource("15_vgie2"), ExtResource("16_and0o"), ExtResource("17_vgie2"), ExtResource("18_d4dc6"), ExtResource("19_7wxy1"), ExtResource("20_8ce4n")])
+inventory = NodePath("../StorytellerManager")
+available_emojis = Array[ExtResource("14_unus1")]([ExtResource("15_vgie2"), ExtResource("16_and0o"), ExtResource("17_vgie2"), ExtResource("18_d4dc6"), ExtResource("19_7wxy1"), ExtResource("20_8ce4n"), ExtResource("17_8ce4n"), ExtResource("18_o0i6v"), ExtResource("19_1ubp3"), ExtResource("20_oi0bv"), ExtResource("21_yfdo3"), ExtResource("22_eckhq")])
 
 [node name="NextStorytellerButton" type="Button" parent="." unique_id=1130132695]
 anchors_preset = 6
@@ -167,6 +169,7 @@ text = "Next Storyteller
 "
 
 [node name="StoryUI" parent="." unique_id=2026066125 instance=ExtResource("5_a2ia3")]
+visible = false
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
@@ -174,6 +177,92 @@ offset_right = 1920.0
 offset_bottom = 1080.0
 grow_horizontal = 1
 grow_vertical = 1
+
+[node name="TutorialUI" parent="." unique_id=1007091507 instance=ExtResource("24_o0i6v")]
+visible = false
+anchors_preset = 0
+anchor_left = 0.0
+anchor_right = 0.0
+offset_left = 1320.0
+offset_right = 1920.0
+grow_horizontal = 1
+
+[node name="TutorialHints" type="Node" parent="TutorialUI" unique_id=1900683079]
+
+[node name="Label" type="Label" parent="TutorialUI/TutorialHints" unique_id=906426313]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 5.0
+offset_top = 12.0
+offset_right = 333.0
+offset_bottom = 165.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "Choose between the book genres here =>
+
+Each genre has its own story structure and unique emoji interpretations"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label5" type="Label" parent="TutorialUI/TutorialHints" unique_id=1059792757]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 8.0
+offset_top = 275.0
+offset_right = 336.0
+offset_bottom = 428.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "                   Drag and drop emojis here =>
+
+Each slot represents a specific narrative role and determines how the selected emoji will be interpreted"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label2" type="Label" parent="TutorialUI/TutorialHints" unique_id=545263564]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 3.0
+offset_top = 748.0
+offset_right = 331.0
+offset_bottom = 901.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "                              Pick emojis from here =>
+
+Each storyteller offers a selection of three emojis. Drag these emojis into the book"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label3" type="Label" parent="TutorialUI/TutorialHints" unique_id=1574730841]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 1582.0
+offset_top = 676.0
+offset_right = 1910.0
+offset_bottom = 829.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "<== Generate your story                              
+
+All the book slots have to be filled out first"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Label4" type="Label" parent="TutorialUI/TutorialHints" unique_id=78465604]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 1583.0
+offset_top = 795.0
+offset_right = 1911.0
+offset_bottom = 948.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "<== Remove emojis from the book             
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
 
 [connection signal="pressed" from="WriteButton" to="StoryGenerator" method="_on_button_pressed"]
 [connection signal="pressed" from="ClearButton" to="BookUI" method="_on_clear_button_pressed"]

@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://2g3rm0t5d258"]
+
+[ext_resource type="Script" uid="uid://ds18hn224ylp5" path="res://Scripts/Tutorial/tutorial_ui.gd" id="1_ryvqc"]
+
+[node name="tutorial_ui" type="Control" unique_id=1007091507]
+layout_mode = 3
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -600.0
+offset_bottom = 500.0
+grow_horizontal = 0
+script = ExtResource("1_ryvqc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=524980605]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.8117647)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=853723879]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -90.0
+offset_bottom = 90.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+
+[node name="CloseButton" type="Button" parent="MarginContainer" unique_id=1796248788]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_font_sizes/font_size = 32
+text = "X"
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1037153742]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 10.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 80
+theme_override_constants/margin_top = 80
+theme_override_constants/margin_right = 80
+theme_override_constants/margin_bottom = 50
+
+[node name="Tutorial Info" type="Label" parent="MarginContainer2" unique_id=964587611]
+custom_minimum_size = Vector2(400, 380)
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_font_sizes/font_size = 20
+text = "This technical demo demonstrates a modular narrative generation system. 
+
+You can get emojis from storyteller and combine them into stories within different book genres.
+
+Experiment with different combinations and discover how the same emoji can be interpreted differently depending on its narrative role and the selected book genre."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[connection signal="pressed" from="MarginContainer/CloseButton" to="." method="_on_close_button_pressed"]

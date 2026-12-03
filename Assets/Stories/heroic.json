@@ -131,6 +131,136 @@
 			"slot_role": "Resolution",
 			"emoji_id": 6,
 			"text": "Beneath the shelter of peaceful trees, the hardships of the journey finally came to an end. With time, the scars of the past would give way to new growth."
+		}		,
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 7,
+			"text": "In a land scarred by the struggles of past generations, stories of fallen heroes served as a reminder of the courage needed to shape a better future."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 7,
+			"text": "The threat of death cast a shadow over the path ahead. Every step forward demanded the courage to face what others feared most."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 7,
+			"text": "The memory of those who had fallen became an unexpected source of strength. Their sacrifices inspired one final act of courage against seemingly impossible odds."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 7,
+			"text": "With the danger finally overcome, a moment was taken to honour those who had faced similar hardships before. Their memory would live on through the deeds of others."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 8,
+			"text": "There were things in the world worth protecting beyond wealth and glory. It was the strength of the heart that inspired the greatest journeys."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 8,
+			"text": "The greatest challenge was not one of strength, but of conviction. Fear and doubt threatened to overcome even the most sincere intentions."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 8,
+			"text": "An unexpected act of compassion brought renewed strength to the struggle. Where force alone had failed, kindness offered another way forward."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 8,
+			"text": "In the end, the greatest reward was not wealth or recognition, but the happiness that came from making a difference. The heart could finally rest."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 9,
+			"text": "Birds soared freely across the open sky, carrying the promise of distant lands and unexplored horizons. Their freedom inspired dreams of adventure."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 9,
+			"text": "The freedom to choose one's own path was threatened by circumstances beyond ordinary control. Breaking free would require determination and courage."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 9,
+			"text": "An unexpected message arrived like a bird descending from the heavens. It revealed a possibility that had previously escaped attention, offering a chance to prevail."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 9,
+			"text": "Like a bird released from its cage, the spirit was finally free from the burdens of the struggle. Beyond the horizon awaited a world of new possibilities."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 10,
+			"text": "Rivers carried their waters towards distant shores, connecting lands both familiar and unknown. Beyond their winding paths lay countless opportunities for adventure."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 10,
+			"text": "The challenges ahead came like waves against an unprotected shore. Each new hardship tested the resolve needed to continue."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 10,
+			"text": "Like water finding its way around an immovable stone, a different approach revealed an unexpected path forward. What strength could not achieve, adaptability made possible."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 10,
+			"text": "The hardships of the struggle faded like ripples upon calm water. At last, there was peace and an opportunity to begin anew."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 11,
+			"text": "Stories spoke of treasures whose true worth could not be measured in gold. The possibility of discovering something extraordinary inspired many to venture beyond the familiar."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 11,
+			"text": "The temptation of wealth and easy rewards threatened to distract from a greater purpose. Resisting such promises became a challenge of its own."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 11,
+			"text": "Something of remarkable value was discovered where little hope remained. Its unexpected usefulness provided the advantage needed to overcome the challenge."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 11,
+			"text": "What had been gained through perseverance proved more valuable than any jewel. It would remain a precious reminder of everything that had been overcome."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 12,
+			"text": "Ancient legends spoke of dragons and deeds that surpassed the limits of ordinary courage. Such stories inspired those who dreamed of achieving greatness of their own."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 12,
+			"text": "A formidable threat stood in the way, possessing a strength worthy of ancient legends. Facing it would demand courage beyond anything previously imagined."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 12,
+			"text": "An extraordinary strength emerged when it was needed most. Like the might of a legendary dragon, it offered the power to overcome what had once seemed unbeatable."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 12,
+			"text": "The struggle became a tale worthy of the legends told across generations. What had once inspired fear would now serve as a testament to courage."
 		}
 	]
 }

@@ -159,6 +159,166 @@
 			"slot_role": "Finale",
 			"emoji_id": 6,
 			"text": "Life gradually returned to its familiar rhythm, and the world continued to grow and change. Yet beneath the surface remained the roots of a story that would not easily be forgotten."
+		}		,
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 7,
+			"text": "The remnants of forgotten lives carried stories that had long since disappeared from living memory. Among them lay truths that had never been fully understood."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 7,
+			"text": "An unsettling reminder of mortality raised questions about circumstances that had previously seemed ordinary. Something suggested that the accepted explanation was incomplete."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 7,
+			"text": "Attention turned towards the remnants of past events. Even the smallest surviving detail could reveal something that had long been overlooked."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 7,
+			"text": "The truth was buried beneath years of silence and neglect. What had long been considered forgotten proved essential to understanding the mystery."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 7,
+			"text": "The discovery gave new meaning to things that had previously been forgotten. Some truths, it seemed, could survive long after those who knew them were gone."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 8,
+			"text": "Behind even the most ordinary faces lay feelings and desires that others could never fully understand. The secrets of the heart were often the hardest to uncover."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 8,
+			"text": "An unexpected emotional response raised doubts about what was believed to be true. There appeared to be feelings involved that had never been openly acknowledged."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 8,
+			"text": "Greater attention was given to personal feelings and hidden attachments. Understanding what mattered most to those involved offered another way of interpreting the evidence."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 8,
+			"text": "Beneath the complicated circumstances lay a deeply personal motive. Feelings that had remained hidden provided the explanation for what had previously seemed unreasonable."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 8,
+			"text": "Although the truth had been uncovered, understanding it brought little comfort. The heart was capable of concealing things that reason alone could never explain."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 9,
+			"text": "Birds carried their songs across distant lands, seemingly unaware of the secrets hidden beneath them. There were stories everywhere, waiting for someone curious enough to listen."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 9,
+			"text": "An unexpected message raised questions about its origin and intended meaning. Whether it was a warning, an invitation or a deliberate distraction remained unclear."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 9,
+			"text": "Looking beyond the immediate surroundings revealed connections that had previously escaped attention. A broader perspective offered new possibilities in the search for answers."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 9,
+			"text": "What had initially appeared meaningless was recognised as a form of communication. Its true significance became clear only when considered from a different perspective."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 9,
+			"text": "The truth was finally free from the silence that had surrounded it. Like a bird carrying a message beyond the horizon, its influence would reach further than anyone could predict."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 10,
+			"text": "Like the still surface of a deep lake, the world appeared calm and familiar. Yet beneath that peaceful appearance lay things that few had ever thought to question."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 10,
+			"text": "A small disturbance disrupted what had previously appeared ordinary. Like ripples spreading across still water, its consequences suggested that something unseen had set events in motion."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 10,
+			"text": "Each new discovery was followed towards its possible source, like tracing a river against its current. Gradually, the origins of the mystery became easier to understand."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 10,
+			"text": "What had been visible on the surface represented only a fraction of the truth. Beneath it lay a series of hidden circumstances that explained the events in an entirely different light."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 10,
+			"text": "The disturbance gradually faded, like ripples disappearing across the surface of water. Yet the knowledge of what lay beneath would never entirely be forgotten."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 11,
+			"text": "Precious things often carried histories far more complicated than their appearances suggested. Their brilliance could conceal stories of ambition, secrecy and forgotten desires."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 11,
+			"text": "Something seemingly insignificant attracted an unusual amount of attention. Its apparent worth did not explain why it had become a matter of such importance."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 11,
+			"text": "Closer examination revealed that an overlooked detail possessed unexpected value. Like a jewel hidden among ordinary stones, it stood out once its significance was understood."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 11,
+			"text": "The mystery revolved around something whose true value had been misunderstood. Recognising its importance revealed motives that had previously remained hidden."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 11,
+			"text": "The knowledge gained proved more valuable than any material reward. It served as a reminder that the greatest discoveries were not always found in the most obvious places."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 12,
+			"text": "Ancient legends spoke of fearsome creatures and extraordinary events that few believed had ever truly occurred. Nevertheless, some stories appeared too persistent to dismiss entirely."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 12,
+			"text": "Something unusual inspired a fear that seemed greater than the circumstances alone could explain. Old beliefs and forgotten stories began to take on an unexpected significance."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 12,
+			"text": "Attention turned towards accounts that had previously been dismissed as exaggerations or superstition. Hidden among unlikely explanations were details worthy of closer examination."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 12,
+			"text": "Fear and imagination had distorted the truth, transforming ordinary details into something far more extraordinary. Separating reality from speculation revealed the true nature of the mystery."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 12,
+			"text": "Although the mystery had been explained, its story continued to grow in the minds of those who heard it. Perhaps this was how legends came into existence."
 		}
 	]
 }
