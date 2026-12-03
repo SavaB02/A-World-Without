@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://di8a46rw4wyf2"]
+
+[ext_resource type="Script" uid="uid://de1pdsy6tiyt4" path="res://Scripts/EmojiRelated/emoji_slot.gd" id="1_gd755"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vgie2"]
+bg_color = Color(0.8980392, 0.83137256, 0.7019608, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.6784314, 0.6, 0.47058824, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="EmojiSlot" type="PanelContainer" unique_id=838977565]
+custom_minimum_size = Vector2(144, 144)
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_vgie2")
+script = ExtResource("1_gd755")
+
+[node name="Label" type="Label" parent="." unique_id=1403416840]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.20392157, 0.14509805, 0.101960786, 1)
+theme_override_font_sizes/font_size = 32
+text = "+"
+horizontal_alignment = 1
+
+[node name="EmojiTexture" type="TextureRect" parent="." unique_id=1829244668]
+layout_mode = 2
+mouse_filter = 2
+expand_mode = 1
+
+[node name="LabelControl" type="Control" parent="." unique_id=501128934]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="EmojiName" type="Label" parent="LabelControl" unique_id=673137880]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+offset_top = -30.0
+offset_bottom = -5.0
+grow_horizontal = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.2027033, 0.14495677, 0.100974806, 1)
+theme_override_font_sizes/font_size = 20
+text = "Test"
+horizontal_alignment = 1
+vertical_alignment = 2

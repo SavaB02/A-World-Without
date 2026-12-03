@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://xpyryrbcwhu8"]
+
+[ext_resource type="Script" uid="uid://ow8nef0qkvsu" path="res://Scripts/StoryTellerRelated/dialogue_ui.gd" id="1_ethgc"]
+[ext_resource type="PackedScene" uid="uid://di8a46rw4wyf2" path="res://Scenes/emoji_slot.tscn" id="1_q8n66"]
+[ext_resource type="Resource" uid="uid://ckflk8c560b2u" path="res://Resources/EmojiData/wolf_emoji_data.tres" id="2_3gjcu"]
+[ext_resource type="Resource" uid="uid://djjqy07ogvp75" path="res://Resources/EmojiData/man_emoji_data.tres" id="3_ethgc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gd755"]
+bg_color = Color(0.23137255, 0.22352941, 0.2, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.5529412, 0.5019608, 0.42745098, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="DialogueUI" type="Control" unique_id=1063586762]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 800.0
+offset_bottom = 220.0
+script = ExtResource("1_ethgc")
+
+[node name="background" type="ColorRect" parent="." unique_id=1463924591]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.28627452, 0.26666668, 0.23921569, 1)
+
+[node name="EmojiSlotContainer" type="GridContainer" parent="." unique_id=1488628325]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20.0
+offset_top = -72.0
+offset_right = 482.0
+offset_bottom = 72.0
+grow_vertical = 2
+theme_override_constants/h_separation = 15
+columns = 3
+
+[node name="EmojiSlot" parent="EmojiSlotContainer" unique_id=838977565 instance=ExtResource("1_q8n66")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gd755")
+emoji_data = ExtResource("2_3gjcu")
+
+[node name="EmojiSlot2" parent="EmojiSlotContainer" unique_id=1465546318 instance=ExtResource("1_q8n66")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gd755")
+emoji_data = ExtResource("3_ethgc")
+
+[node name="EmojiSlot3" parent="EmojiSlotContainer" unique_id=1751681585 instance=ExtResource("1_q8n66")]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gd755")
+emoji_data = ExtResource("2_3gjcu")
+
+[node name="Test" type="Label" parent="." unique_id=279554258]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+offset_right = 40.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "test"

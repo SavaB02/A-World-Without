@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="BookTypeData" format=3 uid="uid://binbsuttybd4o"]
+
+[ext_resource type="Script" uid="uid://dia0nenf5m5at" path="res://Scripts/BookRelated/book_type_data.gd" id="1_14ny7"]
+
+[resource]
+script = ExtResource("1_14ny7")
+type_name = "Dramatic"
+metadata/_custom_type_script = "uid://dia0nenf5m5at"

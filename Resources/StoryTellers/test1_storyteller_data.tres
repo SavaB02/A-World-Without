@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StoryTellerData" format=3 uid="uid://c4mt8gbqrh5vg"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_as4u7"]
+[ext_resource type="Resource" uid="uid://ckflk8c560b2u" path="res://Resources/EmojiData/wolf_emoji_data.tres" id="2_p53jo"]
+[ext_resource type="Script" uid="uid://dqe2h07cxh2d4" path="res://Scripts/StoryTellerRelated/storyteller_data.gd" id="2_t054l"]
+
+[resource]
+script = ExtResource("2_t054l")
+storyteller_name = "Bob"
+dialogue_text = "Hello, I'm test subject number ONE! Here are some emojis."
+emoji_list = Array[ExtResource("1_as4u7")]([ExtResource("2_p53jo"), ExtResource("2_p53jo"), ExtResource("2_p53jo")])
+metadata/_custom_type_script = "uid://dqe2h07cxh2d4"

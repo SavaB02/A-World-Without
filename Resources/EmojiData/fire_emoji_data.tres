@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://d0gkw8e6hbn6q"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_1cqm2"]
+[ext_resource type="Texture2D" uid="uid://dpit5wtis0v7o" path="res://Assets/EmojiTextures/fire.png" id="2_b35dl"]
+
+[resource]
+script = ExtResource("1_1cqm2")
+id = 3
+name = "Fire"
+texture = ExtResource("2_b35dl")
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

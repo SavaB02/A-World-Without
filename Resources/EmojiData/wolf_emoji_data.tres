@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://ckflk8c560b2u"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_rdmic"]
+[ext_resource type="Texture2D" uid="uid://bftqshhltai1r" path="res://Assets/EmojiTextures/wolf.png" id="2_aows7"]
+
+[resource]
+script = ExtResource("1_rdmic")
+id = 1
+name = "Wolf"
+texture = ExtResource("2_aows7")
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

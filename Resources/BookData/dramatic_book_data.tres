@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BookData" format=3 uid="uid://w82d2hgkcq5h"]
+
+[ext_resource type="Script" uid="uid://cob0altj7aakq" path="res://Scripts/BookRelated/book_data.gd" id="1_1wub1"]
+[ext_resource type="Resource" uid="uid://binbsuttybd4o" path="res://Resources/BookTypeData/dramatic_book_type_data.tres" id="1_vfwb8"]
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="2_vfwb8"]
+[ext_resource type="Resource" uid="uid://bc35g31dtx0w6" path="res://Resources/SlotRole/exposition_slot_role_data.tres" id="4_188qr"]
+[ext_resource type="Resource" uid="uid://dn40574n7o8lh" path="res://Resources/SlotRole/climax_slot_role_data.tres" id="5_ub8jb"]
+[ext_resource type="Resource" uid="uid://caajb4llhvbx6" path="res://Resources/SlotRole/resolution_slot_role_data.tres" id="6_7t4v6"]
+
+[resource]
+script = ExtResource("1_1wub1")
+book_type = ExtResource("1_vfwb8")
+slots = Array[ExtResource("2_vfwb8")]([ExtResource("4_188qr"), ExtResource("5_ub8jb"), ExtResource("6_7t4v6")])
+metadata/_custom_type_script = "uid://cob0altj7aakq"

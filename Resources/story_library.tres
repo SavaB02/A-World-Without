@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="StoryLibrary" format=3 uid="uid://inn0qcu3omqf"]
+
+[ext_resource type="Script" uid="uid://dhox014ycy0ck" path="res://Scripts/GeneratorRelated/story_library.gd" id="1_lmpfe"]
+
+[resource]
+script = ExtResource("1_lmpfe")
+story_files = Array[String](["res://Assets/Stories/heroic.json"])
+metadata/_custom_type_script = "uid://dhox014ycy0ck"

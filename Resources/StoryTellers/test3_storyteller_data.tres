@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="StoryTellerData" format=3 uid="uid://epq40xy0qub0"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_jew0l"]
+[ext_resource type="Script" uid="uid://dqe2h07cxh2d4" path="res://Scripts/StoryTellerRelated/storyteller_data.gd" id="2_3pbt2"]
+
+[resource]
+script = ExtResource("2_3pbt2")
+metadata/_custom_type_script = "uid://dqe2h07cxh2d4"

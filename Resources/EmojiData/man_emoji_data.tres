@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://djjqy07ogvp75"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_ksot6"]
+[ext_resource type="Texture2D" uid="uid://bl888otnpkg7s" path="res://Assets/EmojiTextures/man.png" id="2_ksot6"]
+
+[resource]
+script = ExtResource("1_ksot6")
+id = 2
+name = "Man"
+texture = ExtResource("2_ksot6")
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"
