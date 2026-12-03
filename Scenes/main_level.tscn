@@ -189,7 +189,7 @@ grow_horizontal = 1
 
 [node name="TutorialHints" type="Node" parent="TutorialUI" unique_id=1900683079]
 
-[node name="Label" type="Label" parent="TutorialUI/TutorialHints" unique_id=906426313]
+[node name="genreTutorial" type="Label" parent="TutorialUI/TutorialHints" unique_id=906426313]
 custom_minimum_size = Vector2(328, 153)
 offset_left = 5.0
 offset_top = 12.0
@@ -204,12 +204,12 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Label5" type="Label" parent="TutorialUI/TutorialHints" unique_id=1059792757]
+[node name="bookTutorial" type="Label" parent="TutorialUI/TutorialHints" unique_id=1059792757]
 custom_minimum_size = Vector2(328, 153)
-offset_left = 8.0
-offset_top = 275.0
-offset_right = 336.0
-offset_bottom = 428.0
+offset_left = 2.0
+offset_top = 307.0
+offset_right = 330.0
+offset_bottom = 460.0
 theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
 theme_override_constants/line_spacing = -3
 text = "                   Drag and drop emojis here =>
@@ -219,7 +219,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Label2" type="Label" parent="TutorialUI/TutorialHints" unique_id=545263564]
+[node name="storytellerTutorial" type="Label" parent="TutorialUI/TutorialHints" unique_id=545263564]
 custom_minimum_size = Vector2(328, 153)
 offset_left = 3.0
 offset_top = 748.0
@@ -234,7 +234,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Label3" type="Label" parent="TutorialUI/TutorialHints" unique_id=1574730841]
+[node name="writestoryTutorial" type="Label" parent="TutorialUI/TutorialHints" unique_id=1574730841]
 custom_minimum_size = Vector2(328, 153)
 offset_left = 1582.0
 offset_top = 676.0
@@ -249,7 +249,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
-[node name="Label4" type="Label" parent="TutorialUI/TutorialHints" unique_id=78465604]
+[node name="clearbookTutorial" type="Label" parent="TutorialUI/TutorialHints" unique_id=78465604]
 custom_minimum_size = Vector2(328, 153)
 offset_left = 1583.0
 offset_top = 795.0
@@ -260,6 +260,51 @@ theme_override_constants/line_spacing = -3
 text = "<== Remove emojis from the book             
 
 "
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="newstorytellerTutorial" type="Label" parent="TutorialUI/TutorialHints" unique_id=436255811]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 814.0
+offset_top = 895.0
+offset_right = 1142.0
+offset_bottom = 1048.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "^
+
+If you run out of emojis, click this button to generate a new storyteller    
+
+"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="newstorytellerTutorial2" type="Label" parent="TutorialUI/TutorialHints" unique_id=1518759246]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 338.0
+offset_top = 895.0
+offset_right = 666.0
+offset_bottom = 1048.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "Note that you are not required to use all emoijis storytellers provide
+
+Skip to the next storyteller if you want to find a new emoji to use"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="newstorytellerTutorial3" type="Label" parent="TutorialUI/TutorialHints" unique_id=1081983549]
+custom_minimum_size = Vector2(328, 153)
+offset_left = 2.0
+offset_top = 429.0
+offset_right = 330.0
+offset_bottom = 582.0
+theme_override_colors/font_color = Color(0.9490196, 0.8980392, 0.8039216, 1)
+theme_override_constants/line_spacing = -3
+text = "Note that one you've filled out some of the slots in the book, you won't be able to change the genre, before removing all emojis from it"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
