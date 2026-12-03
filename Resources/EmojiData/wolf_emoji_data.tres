@@ -8,4 +8,7 @@ script = ExtResource("1_rdmic")
 id = 1
 name = "Wolf"
 texture = ExtResource("2_aows7")
+description = "Wolf, howl, pack
+
+Hunger, loyalty, instinct, wilderness, companionship"
 metadata/_custom_type_script = "uid://brqn4ycscg8ew"

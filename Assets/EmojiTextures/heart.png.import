@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://11emjr5bi7gt"
-path="res://.godot/imported/page.png-777b6106d44699aabce82cd4e37c6e86.ctex"
+uid="uid://c8k3bxut6skiq"
+path="res://.godot/imported/heart.png-af097b5735c95d2a598fbed93b8e389d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/page.png"
-dest_files=["res://.godot/imported/page.png-777b6106d44699aabce82cd4e37c6e86.ctex"]
+source_file="res://Assets/EmojiTextures/heart.png"
+dest_files=["res://.godot/imported/heart.png-af097b5735c95d2a598fbed93b8e389d.ctex"]
 
 [params]
 

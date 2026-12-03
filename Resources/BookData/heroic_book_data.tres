@@ -2,14 +2,14 @@
 
 [ext_resource type="Resource" uid="uid://cky40j3noh2t0" path="res://Resources/BookTypeData/heroic_book_type_data.tres" id="1_aq3lm"]
 [ext_resource type="Script" uid="uid://cob0altj7aakq" path="res://Scripts/BookRelated/book_data.gd" id="2_aq3lm"]
-[ext_resource type="Resource" uid="uid://bc35g31dtx0w6" path="res://Resources/SlotRole/exposition_slot_role_data.tres" id="3_aq3lm"]
 [ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="3_hgeej"]
-[ext_resource type="Resource" uid="uid://dn40574n7o8lh" path="res://Resources/SlotRole/climax_slot_role_data.tres" id="5_3gdaf"]
-[ext_resource type="Resource" uid="uid://k0ievn0pqx46" path="res://Resources/SlotRole/confrontation_slot_role_data.tres" id="5_aq3lm"]
-[ext_resource type="Resource" uid="uid://caajb4llhvbx6" path="res://Resources/SlotRole/resolution_slot_role_data.tres" id="6_bnm0e"]
+[ext_resource type="Resource" uid="uid://bc35g31dtx0w6" path="res://Resources/SlotRoles/HeroicSlotRoles/exposition_slot_role.tres" id="4_aq3lm"]
+[ext_resource type="Resource" uid="uid://k0ievn0pqx46" path="res://Resources/SlotRoles/HeroicSlotRoles/confrontation_slot_role.tres" id="5_hgeej"]
+[ext_resource type="Resource" uid="uid://dn40574n7o8lh" path="res://Resources/SlotRoles/HeroicSlotRoles/climax_slot_role.tres" id="6_3gdaf"]
+[ext_resource type="Resource" uid="uid://caajb4llhvbx6" path="res://Resources/SlotRoles/HeroicSlotRoles/resolution_slot_role.tres" id="7_bnm0e"]
 
 [resource]
 script = ExtResource("2_aq3lm")
 book_type = ExtResource("1_aq3lm")
-slots = Array[ExtResource("3_hgeej")]([ExtResource("3_aq3lm"), ExtResource("5_aq3lm"), ExtResource("5_3gdaf"), ExtResource("6_bnm0e")])
+slots = Array[ExtResource("3_hgeej")]([ExtResource("4_aq3lm"), ExtResource("5_hgeej"), ExtResource("6_3gdaf"), ExtResource("7_bnm0e")])
 metadata/_custom_type_script = "uid://cob0altj7aakq"

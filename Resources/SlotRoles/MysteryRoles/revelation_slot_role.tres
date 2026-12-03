@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://bruc1sxh3kdl4"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_x6jnk"]
+
+[resource]
+script = ExtResource("1_x6jnk")
+slot_role = "Revelation"
+id = 4
+description = "Reveals a hidden motive, forgotten event or the true nature of something."
+metadata/_custom_type_script = "uid://1uq07gho8wup"

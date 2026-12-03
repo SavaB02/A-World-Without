@@ -8,4 +8,7 @@ script = ExtResource("1_ksot6")
 id = 2
 name = "Man"
 texture = ExtResource("2_ksot6")
+description = "Man, stranger, traveller, warrior
+
+Humanity, ambition, pride, companionship, responsibility"
 metadata/_custom_type_script = "uid://brqn4ycscg8ew"

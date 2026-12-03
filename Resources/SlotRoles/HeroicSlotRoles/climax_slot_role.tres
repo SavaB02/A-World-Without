@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://dn40574n7o8lh"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_jmco4"]
+
+[resource]
+script = ExtResource("1_jmco4")
+slot_role = "Climax"
+id = 3
+description = "Sudden hero arrival, terrain assistance or a legendary item.
+"
+metadata/_custom_type_script = "uid://1uq07gho8wup"

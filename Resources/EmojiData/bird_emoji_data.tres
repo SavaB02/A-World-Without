@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://cvvoo4ypigfy4"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_dgh7y"]
+[ext_resource type="Texture2D" uid="uid://cc5b8k5qxh7b" path="res://Assets/EmojiTextures/bird.png" id="2_dgh7y"]
+
+[resource]
+script = ExtResource("1_dgh7y")
+id = 9
+name = "Bird"
+texture = ExtResource("2_dgh7y")
+description = "Bird, wings, song:
+
+Freedom, hope, escape, new beginning."
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

@@ -7,3 +7,4 @@ class_name EmojiData
 @export var id := 0
 @export var name: String
 @export var texture: Texture2D
+@export_multiline() var description: String

@@ -1,0 +1,166 @@
+{
+  "genre": "Tragedy",
+  "rules": 
+	[
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 1,
+			"text": "Like a lone wolf wandering beneath an empty sky, a restless soul searched for somewhere to belong. Solitude had become an all too familiar companion."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 1,
+			"text": "For a brief moment, the promise of companionship made the future seem less uncertain. Perhaps no one would have to face the hardships ahead alone."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 1,
+			"text": "Fear gradually overcame reason, allowing desperate instincts to take control. What began as an attempt at self-preservation only brought ruin closer."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 1,
+			"text": "The bonds that had once offered comfort were torn apart. Where there had been companionship, only an unbearable emptiness remained."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 1,
+			"text": "A distant howl echoed through the silence, carrying a sorrow that no words could express. Some wounds would never truly heal."
+		},
+		
+		
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 2,
+			"text": "There once lived a man with ordinary desires and extraordinary expectations of the future. He believed that happiness was still within his reach."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 2,
+			"text": "An unexpected act of kindness offered a glimpse of a better life. For the first time in a long while, the future seemed worth believing in."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 2,
+			"text": "Pride clouded judgement, making it difficult to recognise the consequences of the choices being made. By the time the danger became apparent, it was already too late."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 2,
+			"text": "A precious connection was lost, leaving behind words that would never be spoken. No amount of regret could restore what had been taken away."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 2,
+			"text": "The days that followed were filled with thoughts of what could have been. Life continued, but it would never feel quite the same."
+		},
+		
+		
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 3,
+			"text": "In a cold, selfish world, a fragile flame offered little warmth. But that gentle light was among the few comforts that remained."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 3,
+			"text": "A burning desire gave new meaning to life. Even the greatest hardships seemed bearable while that passion endured."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 3,
+			"text": "Over time, the desire grew into an uncontrollable obsession, destroying everything in its way. What once provided purpose had become a source of destruction."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 3,
+			"text": "Like ashes scattered by the wind, everything that was once precious slipped away, beyond reach."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 3,
+			"text": "The warmth of better days had faded, leaving only the embers of distant memories. What remained was a silence that even time struggled to overcome."
+		},
+		
+		
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 4,
+			"text": "In a world where wealth and authority were mistaken for happiness, the brilliance of a crown concealed the heavy burden that came with it."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 4,
+			"text": "The prospect of a greater future offered comfort and inspiration. Perhaps the recognition and respect that once seemed unattainable were finally within reach."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 4,
+			"text": "Ambition gradually became more important than everything else. Blinded by the desire for greatness, little consideration was given to what might be sacrificed along the way."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 4,
+			"text": "Everything that once brought a sense of pride and dignity lost its meaning. No amount of wealth or authority could replace what had been taken away."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 4,
+			"text": "What might have become a glorious legacy was remembered instead as a cautionary tale. Even the brightest crown could not conceal the sorrow left behind."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 5,
+			"text": "Life seemed to offer little beyond familiar disappointments. Somewhere beyond those closed doors, however, there was still the possibility of something better."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 5,
+			"text": "An unexpected opportunity opened a door towards a seemingly brighter future. For a moment, the limitations of the past no longer seemed so permanent."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 5,
+			"text": "Something that should have remained hidden was brought to light. The consequences of that discovery proved far more devastating than anyone could have anticipated."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 5,
+			"text": "The possibility of returning to a happier life slowly disappeared. Some doors, once closed, could never be opened again."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 5,
+			"text": "Among the memories of the past remained countless unanswered questions and missed opportunities. Perhaps the most painful truths were those that came to light too late."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 6,
+			"text": "Like the roots of an ancient tree, the simple comforts of life provided a sense of stability. It was easy to believe that such things would endure forever."
+		},
+		{
+			"slot_role": "Hope",
+			"emoji_id": 6,
+			"text": "Like the first leaves of spring, a small hope began to grow. Perhaps the hardships of the past would finally give way to something beautiful."
+		},
+		{
+			"slot_role": "Downfall",
+			"emoji_id": 6,
+			"text": "What had seemed firmly rooted began to weaken. Small troubles, left unnoticed for far too long, gradually grew into something beyond repair."
+		},
+		{
+			"slot_role": "Loss",
+			"emoji_id": 6,
+			"text": "The foundations upon which happiness once rested were torn away. Like a tree deprived of its roots, what remained could no longer flourish."
+		},
+		{
+			"slot_role": "Aftermath",
+			"emoji_id": 6,
+			"text": "Seasons passed and the world continued to change. Yet beneath the appearance of new growth remained the deep roots of a sorrow that time could not erase."
+		}
+	]
+}

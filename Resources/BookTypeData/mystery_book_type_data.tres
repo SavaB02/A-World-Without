@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="BookTypeData" format=3 uid="uid://bwbya14n0nbtg"]
+
+[ext_resource type="Script" uid="uid://dia0nenf5m5at" path="res://Scripts/BookRelated/book_type_data.gd" id="1_fli1u"]
+
+[resource]
+script = ExtResource("1_fli1u")
+type_name = "Mystery"
+metadata/_custom_type_script = "uid://dia0nenf5m5at"

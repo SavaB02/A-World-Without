@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://k0ievn0pqx46"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_nu08f"]
+
+[resource]
+script = ExtResource("1_nu08f")
+slot_role = "Confrontation"
+id = 2
+description = "Sets up the main antagonist, obstacle or an obsession."
+metadata/_custom_type_script = "uid://1uq07gho8wup"

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://etpymjg115sp"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_5fwav"]
+[ext_resource type="Texture2D" uid="uid://c8k3bxut6skiq" path="res://Assets/EmojiTextures/heart.png" id="2_5fwav"]
+
+[resource]
+script = ExtResource("1_5fwav")
+id = 8
+name = "Heart"
+texture = ExtResource("2_5fwav")
+description = "Heart, love, affection
+
+Love, compassion, devotion, sacrifice"
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

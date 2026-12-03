@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://d176sbfhp36v"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_bevnb"]
+
+[resource]
+script = ExtResource("1_bevnb")
+slot_role = "Aftermath"
+id = 5
+description = "Reflects the lasting consequences, emotional suffering or lessons learned from the tragedy."
+metadata/_custom_type_script = "uid://1uq07gho8wup"

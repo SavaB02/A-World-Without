@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://b1a3itqr3ww1x"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_avd1o"]
+
+[resource]
+script = ExtResource("1_avd1o")
+slot_role = "Investigation"
+id = 3
+description = "Provides a clue, potential suspect or a means of uncovering the truth."
+metadata/_custom_type_script = "uid://1uq07gho8wup"

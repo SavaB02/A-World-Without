@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://cwqay6j1fhj6i"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_lsamw"]
+[ext_resource type="Texture2D" uid="uid://bpn3n7kyyh1xo" path="res://Assets/EmojiTextures/key.png" id="2_lsamw"]
+
+[resource]
+script = ExtResource("1_lsamw")
+id = 5
+name = "Key"
+texture = ExtResource("2_lsamw")
+description = "Key, lock, secret
+
+Secrets, discoveries, access,  opportunities."
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

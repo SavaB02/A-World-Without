@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://nc87e63h5fkj"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_bbblr"]
+[ext_resource type="Texture2D" uid="uid://5e7sjvsg7auh" path="res://Assets/EmojiTextures/skull.png" id="2_bbblr"]
+
+[resource]
+script = ExtResource("1_bbblr")
+id = 7
+name = "Skull"
+texture = ExtResource("2_bbblr")
+description = "Skull, death, loss
+
+Death, mortality, loss, danger"
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

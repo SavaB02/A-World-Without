@@ -4,5 +4,5 @@
 
 [resource]
 script = ExtResource("1_lmpfe")
-story_files = Array[String](["res://Assets/Stories/heroic.json"])
+story_files = Array[String](["res://Assets/Stories/heroic.json", "res://Assets/Stories/tragedy.json", "res://Assets/Stories/mystery.json"])
 metadata/_custom_type_script = "uid://dhox014ycy0ck"

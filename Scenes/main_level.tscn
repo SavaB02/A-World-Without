@@ -4,10 +4,11 @@
 [ext_resource type="Script" uid="uid://cob0altj7aakq" path="res://Scripts/BookRelated/book_data.gd" id="2_6l6h0"]
 [ext_resource type="Script" uid="uid://jtt3elt0hq3d" path="res://Scripts/GeneratorRelated/story_generator.gd" id="2_ikcpc"]
 [ext_resource type="Resource" uid="uid://inn0qcu3omqf" path="res://Resources/story_library.tres" id="3_5erdv"]
-[ext_resource type="Resource" uid="uid://w82d2hgkcq5h" path="res://Resources/BookData/dramatic_book_data.tres" id="4_o18aq"]
+[ext_resource type="Resource" uid="uid://w82d2hgkcq5h" path="res://Resources/BookData/tragedy_book_data.tres" id="4_o18aq"]
 [ext_resource type="Resource" uid="uid://ckx56ijcbspqx" path="res://Resources/BookData/heroic_book_data.tres" id="4_qbrl8"]
 [ext_resource type="Script" uid="uid://dd3qhmmu5xd02" path="res://Scripts/StoryTellerRelated/storyteller_inventory.gd" id="5_2jcip"]
 [ext_resource type="PackedScene" uid="uid://bhx8wj22xa8b5" path="res://Scenes/story_ui.tscn" id="5_a2ia3"]
+[ext_resource type="Resource" uid="uid://da8h7lmdndtnu" path="res://Resources/BookData/mystery_book_data.tres" id="5_and0o"]
 [ext_resource type="Script" uid="uid://dqe2h07cxh2d4" path="res://Scripts/StoryTellerRelated/storyteller_data.gd" id="6_6l6h0"]
 [ext_resource type="PackedScene" uid="uid://xpyryrbcwhu8" path="res://Scenes/dialogue_ui.tscn" id="6_236hc"]
 [ext_resource type="Resource" uid="uid://c4mt8gbqrh5vg" path="res://Resources/StoryTellers/test1_storyteller_data.tres" id="7_o18aq"]
@@ -17,6 +18,9 @@
 [ext_resource type="Resource" uid="uid://ckflk8c560b2u" path="res://Resources/EmojiData/wolf_emoji_data.tres" id="15_vgie2"]
 [ext_resource type="Resource" uid="uid://djjqy07ogvp75" path="res://Resources/EmojiData/man_emoji_data.tres" id="16_and0o"]
 [ext_resource type="Resource" uid="uid://d0gkw8e6hbn6q" path="res://Resources/EmojiData/fire_emoji_data.tres" id="17_vgie2"]
+[ext_resource type="Resource" uid="uid://1xa3hqlp201d" path="res://Resources/EmojiData/crown_emoji_data.tres" id="18_d4dc6"]
+[ext_resource type="Resource" uid="uid://cwqay6j1fhj6i" path="res://Resources/EmojiData/key_emoji_data.tres" id="19_7wxy1"]
+[ext_resource type="Resource" uid="uid://bgidxwgwqhqjq" path="res://Resources/EmojiData/tree_emoji_data.tres" id="20_8ce4n"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jf8f8"]
 bg_color = Color(0.23137255, 0.22352941, 0.2, 1)
@@ -73,7 +77,7 @@ offset_left = 340.0
 offset_top = 1.0
 offset_right = 1580.0
 offset_bottom = 682.0
-available_books = Array[ExtResource("2_6l6h0")]([ExtResource("4_qbrl8"), ExtResource("4_o18aq")])
+available_books = Array[ExtResource("2_6l6h0")]([ExtResource("4_qbrl8"), ExtResource("4_o18aq"), ExtResource("5_and0o")])
 type_selector = NodePath("../BookTypeButton")
 write_story_button = NodePath("../WriteButton")
 
@@ -140,7 +144,7 @@ offset_top = 684.0
 offset_right = 1141.0
 offset_bottom = 904.0
 inventory = NodePath("../StoryTellersInventory")
-available_emojis = Array[ExtResource("14_unus1")]([ExtResource("15_vgie2"), ExtResource("16_and0o"), ExtResource("17_vgie2")])
+available_emojis = Array[ExtResource("14_unus1")]([ExtResource("15_vgie2"), ExtResource("16_and0o"), ExtResource("17_vgie2"), ExtResource("18_d4dc6"), ExtResource("19_7wxy1"), ExtResource("20_8ce4n")])
 
 [node name="NextStorytellerButton" type="Button" parent="." unique_id=1130132695]
 anchors_preset = 6
@@ -163,7 +167,6 @@ text = "Next Storyteller
 "
 
 [node name="StoryUI" parent="." unique_id=2026066125 instance=ExtResource("5_a2ia3")]
-visible = false
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0

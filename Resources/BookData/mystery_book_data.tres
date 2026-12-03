@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="BookData" format=3 uid="uid://da8h7lmdndtnu"]
+
+[ext_resource type="Resource" uid="uid://bwbya14n0nbtg" path="res://Resources/BookTypeData/mystery_book_type_data.tres" id="1_df4mx"]
+[ext_resource type="Script" uid="uid://cob0altj7aakq" path="res://Scripts/BookRelated/book_data.gd" id="2_ubldk"]
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="3_mvpuy"]
+[ext_resource type="Resource" uid="uid://bc35g31dtx0w6" path="res://Resources/SlotRoles/HeroicSlotRoles/exposition_slot_role.tres" id="4_msycv"]
+[ext_resource type="Resource" uid="uid://c0y2kik3ljgkj" path="res://Resources/SlotRoles/MysteryRoles/mystery_slot_role.tres" id="5_ubldk"]
+[ext_resource type="Resource" uid="uid://b1a3itqr3ww1x" path="res://Resources/SlotRoles/MysteryRoles/investigation_slot_role.tres" id="6_mvpuy"]
+[ext_resource type="Resource" uid="uid://bruc1sxh3kdl4" path="res://Resources/SlotRoles/MysteryRoles/revelation_slot_role.tres" id="7_uqhrf"]
+[ext_resource type="Resource" uid="uid://bqgirlfcccnaq" path="res://Resources/SlotRoles/MysteryRoles/finale_slot_role.tres" id="8_lwvlt"]
+
+[resource]
+script = ExtResource("2_ubldk")
+book_type = ExtResource("1_df4mx")
+slots = Array[ExtResource("3_mvpuy")]([ExtResource("4_msycv"), ExtResource("5_ubldk"), ExtResource("6_mvpuy"), ExtResource("7_uqhrf"), ExtResource("8_lwvlt")])
+metadata/_custom_type_script = "uid://cob0altj7aakq"

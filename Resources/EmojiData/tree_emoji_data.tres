@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://bgidxwgwqhqjq"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_lomht"]
+[ext_resource type="Texture2D" uid="uid://bc3y2tdhm548q" path="res://Assets/EmojiTextures/evergreen-tree.png" id="2_lomht"]
+
+[resource]
+script = ExtResource("1_lomht")
+id = 6
+name = "Tree"
+texture = ExtResource("2_lomht")
+description = "Tree, forest, nature
+
+Life, growth, family, roots, shelter and the passage of time."
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

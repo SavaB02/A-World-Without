@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://bqgirlfcccnaq"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_7hyed"]
+
+[resource]
+script = ExtResource("1_7hyed")
+slot_role = "Finale"
+id = 5
+description = "Establishes the consequences of the discovery, a resolved mystery or a lingering question."
+metadata/_custom_type_script = "uid://1uq07gho8wup"

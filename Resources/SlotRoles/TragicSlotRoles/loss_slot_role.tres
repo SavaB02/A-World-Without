@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SlotRoleData" format=3 uid="uid://bjjbtulgxu8pb"]
+
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="1_bp1to"]
+
+[resource]
+script = ExtResource("1_bp1to")
+slot_role = "Loss"
+id = 4
+description = "Introduces a fatal mistake, destructive influence or unfortunate event."
+metadata/_custom_type_script = "uid://1uq07gho8wup"

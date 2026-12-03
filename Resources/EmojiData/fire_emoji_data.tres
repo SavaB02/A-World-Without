@@ -8,4 +8,7 @@ script = ExtResource("1_1cqm2")
 id = 3
 name = "Fire"
 texture = ExtResource("2_b35dl")
+description = "Flame, ashes, warmth
+
+Destruction, passion, anger, hope"
 metadata/_custom_type_script = "uid://brqn4ycscg8ew"

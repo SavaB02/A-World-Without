@@ -1,0 +1,164 @@
+{
+  "genre": "Mystery",
+  "rules":
+	[
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 1,
+			"text": "Beyond the familiar paths lay a wilderness where distant howls disturbed the quiet nights. Few understood what truly happened within its depths."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 1,
+			"text": "A strange howl broke the silence, repeating with an unsettling regularity. Whether it was a warning, a signal or something else remained unclear."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 1,
+			"text": "Like a wolf following a scent, the search continued through a trail of subtle clues. Each discovery brought the truth a little closer."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 1,
+			"text": "The truth lay in the connection between seemingly unrelated details. What had appeared isolated was, in fact, part of something much greater."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 1,
+			"text": "Although much had become clear, an unsettling feeling remained. Like a distant howl in the night, the memory of the mystery refused to fade."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 2,
+			"text": "There once lived a curious man who took an interest in things that others chose to ignore. To him, even the most ordinary surroundings concealed unanswered questions."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 2,
+			"text": "A mysterious stranger became the subject of growing suspicion. Their unusual behaviour suggested that something was not quite as it seemed."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 2,
+			"text": "An unexpected witness offered a piece of information that had previously gone unnoticed. Their account gave the search for answers a new direction."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 2,
+			"text": "Behind the mystery lay a deliberate human intention. What had initially seemed like a coincidence was the result of someone's carefully considered actions."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 2,
+			"text": "With the truth finally uncovered, the world could no longer be viewed in quite the same way. Some knowledge was impossible to forget."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 3,
+			"text": "Under the flickering light of a flame, everything appeared ordinary enough. Yet beyond its reach lay secrets waiting to be uncovered."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 3,
+			"text": "An unexpected trace of smoke suggested that something unusual had taken place. Its origin, however, remained unknown."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 3,
+			"text": "Like embers surviving a dying fire, fragments of evidence remained scattered and overlooked. Within them lay a clue that could not be ignored."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 3,
+			"text": "The truth had been obscured by a veil of deception. Once the misleading details were stripped away, the real nature of the mystery became clear."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 3,
+			"text": "Like a flame illuminating a darkened room, the truth brought clarity to what had once been incomprehensible. Yet every light casts a shadow, and some questions remained unanswered."
+		}		,
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 4,
+			"text": "In a society shaped by wealth and authority, appearances often mattered more than the truth. Even the finest jewellery could conceal a history known to very few."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 4,
+			"text": "An unusual connection to those of higher standing raised a number of uncomfortable questions. There seemed to be more at stake than anyone was willing to admit."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 4,
+			"text": "Closer attention was given to matters of wealth, influence and authority. Understanding who stood to benefit offered a promising direction in the search for answers."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 4,
+			"text": "At the heart of the mystery lay a desire for power and control. What had once seemed incomprehensible began to make sense when viewed through the ambitions of those involved."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 4,
+			"text": "The discovery served as a reminder that neither wealth nor authority could guarantee an innocent reputation. Even the most respected names could carry secrets."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 5,
+			"text": "Every locked door carried the promise of something hidden beyond it. For those curious enough to seek answers, even the smallest secret could lead to an unexpected discovery."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 5,
+			"text": "Something had been deliberately kept beyond reach, hidden from curious eyes. What it was, and why it needed to remain concealed, became a matter of growing interest."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 5,
+			"text": "An overlooked detail provided the key to a new line of investigation. Information that had once seemed inaccessible was gradually brought within reach."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 5,
+			"text": "The final piece of information unlocked the meaning behind the earlier discoveries. What had once seemed impossible to understand now formed a remarkably clear picture."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 5,
+			"text": "One secret had finally been uncovered, but knowledge often opened more doors than it closed. Somewhere beyond them, further mysteries remained."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 6,
+			"text": "Among ancient trees and quiet landscapes lay traces of a forgotten past. Nature had gradually concealed much of what had once been known."
+		},
+		{
+			"slot_role": "Mystery",
+			"emoji_id": 6,
+			"text": "Something appeared strangely out of place, disturbing the natural order of familiar surroundings. Whether it was the result of chance or deliberate intervention remained uncertain."
+		},
+		{
+			"slot_role": "Investigation",
+			"emoji_id": 6,
+			"text": "Rather than focusing solely on recent events, the search reached deeper into the past. Like following the roots of an ancient tree, each discovery revealed another hidden connection."
+		},
+		{
+			"slot_role": "Revelation",
+			"emoji_id": 6,
+			"text": "The origins of the mystery reached much further into the past than initially suspected. Time had concealed the connection between its beginnings and its present consequences."
+		},
+		{
+			"slot_role": "Finale",
+			"emoji_id": 6,
+			"text": "Life gradually returned to its familiar rhythm, and the world continued to grow and change. Yet beneath the surface remained the roots of a story that would not easily be forgotten."
+		}
+	]
+}

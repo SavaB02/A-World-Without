@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://bqtb1t0gt8llw"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_213n4"]
+[ext_resource type="Texture2D" uid="uid://crocv2frnvwxr" path="res://Assets/EmojiTextures/wave.png" id="2_213n4"]
+
+[resource]
+script = ExtResource("1_213n4")
+id = 10
+name = "Water"
+texture = ExtResource("2_213n4")
+description = "Water, river, sea, wave
+
+Change, uncertainty, cleansing, overwealm"
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

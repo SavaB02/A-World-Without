@@ -56,6 +56,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/h_separation = 65
 theme_override_constants/v_separation = 62
+columns = 2
 
 [node name="EmojiSlotContainerRight" type="GridContainer" parent="." unique_id=1648000985]
 layout_mode = 1
@@ -70,3 +71,4 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/h_separation = 65
 theme_override_constants/v_separation = 62
+columns = 2

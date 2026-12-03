@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://rufnnnarexfc"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_x8d4w"]
+[ext_resource type="Texture2D" uid="uid://c4jeym7lfk3ug" path="res://Assets/EmojiTextures/dragon.png" id="2_x8d4w"]
+
+[resource]
+script = ExtResource("1_x8d4w")
+id = 12
+name = "Dragon"
+texture = ExtResource("2_x8d4w")
+description = "Dragon, beast, legend
+
+Power, danger, fear, greatness"
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

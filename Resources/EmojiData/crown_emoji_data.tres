@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://1xa3hqlp201d"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_j8bkc"]
+[ext_resource type="Texture2D" uid="uid://c6eh7084xn6bc" path="res://Assets/EmojiTextures/crown.png" id="2_j8bkc"]
+
+[resource]
+script = ExtResource("1_j8bkc")
+id = 4
+name = "Crown"
+texture = ExtResource("2_j8bkc")
+description = "Crown, king, ruler, jewelry.
+
+Power, authority, ambition, responsibility and legacy."
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

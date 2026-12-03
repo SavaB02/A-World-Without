@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="BookData" format=3 uid="uid://w82d2hgkcq5h"]
+
+[ext_resource type="Script" uid="uid://cob0altj7aakq" path="res://Scripts/BookRelated/book_data.gd" id="1_1wub1"]
+[ext_resource type="Resource" uid="uid://binbsuttybd4o" path="res://Resources/BookTypeData/tragedy_book_type_data.tres" id="1_vfwb8"]
+[ext_resource type="Script" uid="uid://1uq07gho8wup" path="res://Scripts/BookRelated/slot_role_data.gd" id="2_vfwb8"]
+[ext_resource type="Resource" uid="uid://bc35g31dtx0w6" path="res://Resources/SlotRoles/HeroicSlotRoles/exposition_slot_role.tres" id="4_188qr"]
+[ext_resource type="Resource" uid="uid://b7mw5crtwf5g8" path="res://Resources/SlotRoles/TragicSlotRoles/hope_slot_role.tres" id="5_x78rg"]
+[ext_resource type="Resource" uid="uid://cnwiyfrr1jxve" path="res://Resources/SlotRoles/TragicSlotRoles/downfall_slot_role.tres" id="6_isvfl"]
+[ext_resource type="Resource" uid="uid://bjjbtulgxu8pb" path="res://Resources/SlotRoles/TragicSlotRoles/loss_slot_role.tres" id="7_lhnpj"]
+[ext_resource type="Resource" uid="uid://d176sbfhp36v" path="res://Resources/SlotRoles/TragicSlotRoles/aftermath_slot_role.tres" id="8_6q13h"]
+
+[resource]
+script = ExtResource("1_1wub1")
+book_type = ExtResource("1_vfwb8")
+slots = Array[ExtResource("2_vfwb8")]([ExtResource("4_188qr"), ExtResource("5_x78rg"), ExtResource("6_isvfl"), ExtResource("7_lhnpj"), ExtResource("8_6q13h")])
+metadata/_custom_type_script = "uid://cob0altj7aakq"

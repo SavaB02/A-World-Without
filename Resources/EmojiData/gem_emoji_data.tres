@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EmojiData" format=3 uid="uid://g21qrqcosovw"]
+
+[ext_resource type="Script" uid="uid://brqn4ycscg8ew" path="res://Scripts/EmojiRelated/emoji_data.gd" id="1_aklof"]
+[ext_resource type="Texture2D" uid="uid://dj0qeoipymxl" path="res://Assets/EmojiTextures/gem.png" id="2_aklof"]
+
+[resource]
+script = ExtResource("1_aklof")
+id = 11
+name = "Gem"
+texture = ExtResource("2_aklof")
+description = "Gem, jewel, treasure
+
+Value, temptation, wealth, rarity"
+metadata/_custom_type_script = "uid://brqn4ycscg8ew"

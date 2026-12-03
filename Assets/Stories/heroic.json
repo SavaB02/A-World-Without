@@ -5,43 +5,47 @@
 		{
 			"slot_role": "Exposition",
 			"emoji_id": 1,
-			"text": "A lonely wolf begins the journey."
+			"text": "The howling echoed through the night. A wolf appeared out of the wilderness."
 		},
 		{
 			"slot_role": "Confrontation",
 			"emoji_id": 1,
-			"text": "Suddenly, a wolf came in the way!"
+			"text": "A ravenous pack succumbed to hunger stood in the way, bound to consume everything in its path."
 		},
 		{
 			"slot_role": "Climax",
 			"emoji_id": 1,
-			"text": "The mighty beast was felled in a heartbeat."
+			"text": "Yet even in the darkest moment, the loyalty and courage proved stronger than fear. What once seemed impossible could now be overcome."
 		},
 		{
 			"slot_role": "Resolution",
 			"emoji_id": 1,
-			"text": "Years of running alone had finally caught up to him, and his journey ended here."
+			"text": "Once the struggle was finally behind, comfort was found in companionship. Determination proved that even the strongest obstacles can be overcome."
 		},
+		
+		
 		{
 			"slot_role": "Exposition",
 			"emoji_id": 2,
-			"text": "With nothing but his wits and an unyielding spirit, the man stepped onto the open road."
+			"text": "An ordinary man dreamed of achieving something greater than the life he had always known. Little did he know how soon that ambition would be put to the test."
 		},
 		{
 			"slot_role": "Confrontation",
 			"emoji_id": 2,
-			"text": "Suddenly, a ruthless man stepped out from the shadows, blocking the way with cold, greedy eyes."
+			"text": "Someone driven by selfish ambitions sought to stand in the way. A danger on the path to make the journey all the more difficult."
 		},
 		{
 			"slot_role": "Climax",
 			"emoji_id": 2,
-			"text": "Just as all hope seemed lost, a stranger charged into the fray, turning the tide in a single heartbeat."
+			"text": "Just as all hope seemed lost, a courageous stranger charged into the fray. Their unexpected assistance offered one final chance to prevail."
 		},
 		{
 			"slot_role": "Resolution",
 			"emoji_id": 2,
-			"text": "When the dust finally settled, an old man stepped forward to record the legend for generations to come."
+			"text": "The struggle finally came to an end, and those who had witnessed it expressed their deepest gratitude. The courage shown that day would not be forgotten."
 		},
+		
+		
 		{
 			"slot_role": "Exposition",
 			"emoji_id": 3,
@@ -50,17 +54,83 @@
 		{
 			"slot_role": "Confrontation",
 			"emoji_id": 3,
-			"text": "To move forward meant walking straight into the blaze, where a single misstep promised ruin."
+			"text": "A destructive force spread like wildfire, threatening everything in its path. Left unchecked, it would reduce even the greatest hopes to ashes."
 		},
 		{
 			"slot_role": "Climax",
 			"emoji_id": 3,
-			"text": "The sky split open in a torrent of fire, consuming everything in its path in one blinding, deafening heartbeat."
+			"text": "The sky split open in a torrent of fire, marking the end. Suddenly, a spark of determination ignited once again, and the tide of a struggle finally began to turn."
 		},
 		{
 			"slot_role": "Resolution",
 			"emoji_id": 3,
-			"text": "Where a raging inferno once stood, quiet embers glowed in the dawn, signaling a new beginning."
+			"text": "At last, the warmth of a peaceful fire offered a moment of rest. The hardships of the journey could finally be left behind."
+		},
+		
+		
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 4,
+			"text": "In a land where the crown symbolised both power and duty, greatness was measured not by wealth, but by the deeds worthy of remembrance."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 4,
+			"text": "An ambition for greater power threatened to overshadow everything else. Those who stood in its way would soon discover the true cost of opposing such authority."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 4,
+			"text": "An unexpected royal aid offered a chance to turn the tide. With newfound support, even the greatest obstacle no longer seemed unyealding."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 4,
+			"text": "The deeds accomplished earned a place among those worthy of power. The legacy left behind is now an eternal responsibility."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 5,
+			"text": "Beyond the boundaries of a familiar life lay countless opportunities waiting to be discovered. All that was needed was the courage to open a door to the new beginning."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 5,
+			"text": "The path forward seemed sealed by an obstacle that determination alone could not overcome. Finding a way beyond it would demand ingenuity and perseverance."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 5,
+			"text": "Just when defeat seemed inevitable, an unexpected discovery provided the key to overcoming the challenge. A path that had once seemed closed finally opened."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 5,
+			"text": "With the hardships finally overcome, new doors opened towards a brighter future. What had once seemed beyond reach was now a possibility."
+		},
+
+
+		{
+			"slot_role": "Exposition",
+			"emoji_id": 6,
+			"text": "Beyond the ancient trees and familiar roots of home stretched a world filled with wonders. There was much to discover beneath its endless skies."
+		},
+		{
+			"slot_role": "Confrontation",
+			"emoji_id": 6,
+			"text": "The forces of nature proved relentless, presenting hardships that could not easily be overcome. Progress demanded more strength and endurance than ever before."
+		},
+		{
+			"slot_role": "Climax",
+			"emoji_id": 6,
+			"text": "In the most desperate moment, the surrounding landscape offered an unexpected advantage. Nature itself seemed to provide the opportunity needed to prevail."
+		},
+		{
+			"slot_role": "Resolution",
+			"emoji_id": 6,
+			"text": "Beneath the shelter of peaceful trees, the hardships of the journey finally came to an end. With time, the scars of the past would give way to new growth."
 		}
 	]
 }
